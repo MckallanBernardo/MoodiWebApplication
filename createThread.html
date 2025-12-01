@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Create Thread | Moodi</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="createThread.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">
+    <img src="images/Secondary Horizontal Layout.png" alt="Moodi Logo">
+  </div>
+
+  <div class="nav-inner">
+    <ul class="nav-links">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contactUs.html">Contact Us</a></li>
+      <li><a href="moodiPlus.html">Moodi+</a></li>
+    </ul>
+    <div class="user-profile">Hello, Jordan</div>
+  </div>
+</nav>
+
+<!-- CREATE THREAD SECTION -->
+<section class="create-thread">
+  <h1>Start a Discussion</h1>
+  <p class="create-subtext">
+    Share what’s on your mind. Someone out there will relate.
+  </p>
+
+  <div class="create-box">
+
+    <input type="text" class="thread-title-input" placeholder="(Title) What do you want to talk about?">
+
+    <select class="thread-category" required>
+      <option value="" disabled selected>Select Category</option>
+      <option>General</option>
+      <option>Stress</option>
+      <option>School/Studies</option>
+      <option>Work</option>
+      <option>Relationships</option>
+    </select>
+
+    <textarea class="thread-body-input" placeholder="Type your thoughts here..."></textarea>
+
+    <button class="share-btn" id="shareThreadBtn">Share anonymously</button>
+    <button class="back-btn" id="goBackBtn">Go Back</button>
+
+  </div>
+
+  <div class="reminder-box">
+    <p>
+      <strong>Remember:</strong><br>
+      Be kind and respectful. This space is for encouragement, not criticism.
+    </p>
+  </div>
+</section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-content">
+        <h4>About</h4>
+        <ul>
+          <li><a href="about.html">About Moodi</a></li>
+          <li><a href="about.html#vision">Vision and Mission</a></li>
+          <li><a href="about.html#origin">Our Story</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-content">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contactUs.html">Contact Us</a></li>
+          <li><a href="faq.html">FAQs</a></li>
+          <li><a href="#">Crisis Helplines</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-content">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms and Conditions</a></li>
+          <li><a href="#">Data Protection</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-body">
+      <p>
+        Moodi is not a substitute for professional medical advice, diagnosis, or treatment.
+        If you are in crisis, please contact a licensed professional or call a local helpline immediately.
+      </p>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 Moodi. All rights reserved. Built in South Africa.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+<button id="backToTopBtn" title="Go to top">↑</button>
+
+<!-- Popup Overlay -->
+<div id="popupOverlay" class="popup-overlay">
+  <div class="popup-box">
+    <h3>Thread Shared!</h3>
+    <p>Your thread has been posted anonymously.</p>
+    <button id="popupOkBtn" class="popup-ok-btn">OK</button>
+  </div>
+</div>
+
+<script>
+  const backToTopBtn = document.getElementById("backToTopBtn");
+
+  window.onscroll = function () {
+    if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+      backToTopBtn.style.display = "block";
+    } else {
+      backToTopBtn.style.display = "none";
+    }
+  };
+
+  backToTopBtn.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+
+  // Popup Overlay 
+  const shareBtn = document.getElementById("shareThreadBtn");
+  const backBtn = document.getElementById("goBackBtn");
+  const popup = document.getElementById("popupOverlay");
+  const okBtn = document.getElementById("popupOkBtn");
+
+  shareBtn.addEventListener("click", function (e) {
+    e.preventDefault();
+    popup.style.display = "flex";
+  });
+
+  okBtn.addEventListener("click", function () {
+    popup.style.display = "none";
+    window.location.href = "peerSupport.html";
+  });
+
+  backBtn.addEventListener("click", function () {
+    window.location.href = "peerSupport.html";
+  });
+
+</script>
+</body>
+
+</html>

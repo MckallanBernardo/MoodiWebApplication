@@ -1,0 +1,231 @@
+/* ===== BASE ===== */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@600;700&display=swap');
+@import url('home.css');
+
+body {
+  background-color: #FFF2EC;
+  color: #2D2D2D;
+  font-family: "Nunito", sans-serif;
+}
+
+/* ===== HERO ===== */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 3rem 6rem;
+  background-color: #fff2ec;
+}
+
+.hero-content h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: 2.6rem;
+  color: #1F6F78;
+  margin-bottom: 1rem;
+}
+.hero-content p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+.cta-btn {
+  background-color: #F9844A;
+  color: white;
+  padding: 0.8rem 1.6rem;
+  border-radius: 2rem;
+  text-decoration: none;
+  font-weight: 700;
+  transition: background 0.25s ease;
+}
+.cta-btn:hover { background-color: #f9c74f; }
+
+/* Logged-in user display in navbar */
+.user-profile {
+
+  color: white;
+  padding: 0.5rem 0.95rem;
+  border-radius: 97px;
+  font-weight: bold;
+  white-space: nowrap;
+  cursor: default;
+  border: 2px solid #1F6F78;
+}
+
+/* ===== THREADS SECTION ===== */
+.threads-section {
+  padding: 4rem 2rem;
+  background-color: #FFF2EC;
+  text-align: center;
+}
+
+.threads-header h2 {
+  font-family: "Poppins", sans-serif;
+  color: #1F6F78;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.threads-header p {
+  margin-bottom: 2rem;
+}
+
+/* Threads Box */
+.threads-box {
+  background: white;
+  border-radius: 1rem;
+  max-width: 800px;
+  margin: 0 auto 2rem;
+  padding: 2rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+/* Filters */
+.thread-filters {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.thread-filters button {
+  background-color: transparent;
+  border: 2px solid #1F6F78;
+  color: #1F6F78;
+  border-radius: 2rem;
+  padding: 0.4rem 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.thread-filters button.active,
+.thread-filters button:hover {
+  background-color: #1F6F78;
+  color: white;
+}
+
+/* Threads */
+.thread-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  overflow: hidden; 
+  padding-top: 1rem; 
+}
+
+/* Individual thread */
+.thread-item {
+  border: 1.5px solid #1F6F78;
+  border-radius: 0.8rem;
+  padding: 1rem 1.2rem;
+  text-align: left;
+  background-color: #fff;
+  opacity: 1;
+  transition: opacity 0.3s ease, transform 0.3s ease, height 0.3s ease, margin 0.3s ease, padding 0.3s ease;
+}
+
+.thread-item h3 {
+  font-family: "Poppins", sans-serif;
+  color: #1F6F78;
+  margin-bottom: 0.4rem;
+}
+
+.thread-item p {
+  margin-bottom: 0.5rem;
+}
+
+.reply-count {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.thread-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.post-time {
+  font-style: italic;
+}
+
+/* Hidden threads (collapsed or filtered out) */
+.thread-item.hidden {
+  display: none;
+  opacity: 0;
+  transform: translateY(-10px);
+  pointer-events: none;
+}
+
+
+/* Thread Section Buttons*/
+.thread-filters button,
+.expand-btn,
+.join-btn {
+  font-family: "Nunito", sans-serif;
+  font-weight: bold;
+}
+
+.thread-item {
+  cursor: pointer;               
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.thread-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.thread-item:focus {
+  box-shadow: 0 0 0 4px rgba(31,111,120,0.08);
+}
+
+.thread-list { gap: 1rem; }
+
+
+
+/* Expand button */
+.expand-btn {
+  margin-top: 1.5rem;
+  background-color: #1F6F78;
+  color: white;
+  border: none;
+  border-radius: 2rem;
+  padding: 0.7rem 1.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.expand-btn:hover {
+  background-color: #F9C74F;
+  color: white;
+}
+
+/* Join note */
+.join-note {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.join-note p {
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.join-btn {
+  background-color: #F9844A;
+  color: white;
+  text-decoration: none;
+  padding: 0.8rem 1.6rem;
+  border-radius: 2rem;
+  font-weight: 700;
+  transition: background 0.3s ease;
+}
+.join-btn:hover {
+  background-color: #F9C74F;
+}
+
+

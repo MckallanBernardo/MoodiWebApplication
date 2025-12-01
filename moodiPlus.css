@@ -1,0 +1,335 @@
+/* ================================
+   MOODI HOME PAGE STYLES
+   Brand Palette:
+   Teal: #1F6F78
+   Light Beige: #FFF2EC
+   Saffron Yellow: #F9C74F
+   Coral Orange: #F9844A
+   Charcoal Grey: #2D2D2D
+   ================================ */
+
+/* ========== GLOBAL RESET ========== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: "Nunito", sans-serif;
+  background-color: #fff2ec;
+  color: #2d2d2d;
+  line-height: 1.6;
+}
+
+/* ========== NAVBAR ========== */
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 2rem;
+  /*position: sticky;  Come back to this later */
+  top: 0;
+  z-index: 20;
+  background: transparent; 
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  z-index: 30;
+}
+.logo img {
+  height: 140px; 
+  display: block;
+  border-radius: 50px;
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex: 1;                
+  background-color: #1f6f78; 
+  padding: 0.6rem 1rem;
+  border-radius: 97px;   
+  box-shadow: 0 6px 18px rgba(31,111,120,0.06);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.75rem;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  transform: translateX(50px);
+}
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+  font-size: 1.05rem;       
+  padding: 0.6rem 1rem;      
+  border-radius: 2rem;    
+}
+
+.nav-links a:hover,
+.nav-links .active {
+  /*text-decoration: underline;*/
+  background-color: rgba(255, 255, 255, 0.15); 
+}
+
+
+.login-btn {
+  background-color: #1F6F78;
+  color: #fff;
+  padding: 0.5rem 0.95rem;
+  border-radius: 97px;
+  text-decoration: none;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background 0.2s ease, transform 0.12s ease;
+}
+.login-btn:hover {
+  background-color: #f9c74f;
+  color: white;
+}
+
+/* ========== FOOTER ========== */
+footer {
+  background-color: #1f6f78;
+  color: white;
+  padding: 3rem 2rem 1rem;
+  margin-top: 3rem;
+}
+.footer-container { display: flex; flex-wrap: wrap; justify-content: space-around; gap: 2rem; margin-bottom: 2rem; }
+.footer-content h4 { margin-bottom: 1rem; font-family: "Poppins", sans-serif; color: white; }
+.footer-content ul { list-style: none; }
+.footer-content ul li { margin-bottom: 0.5rem; }
+.footer-content ul a { text-decoration: none; color: white; transition: color 0.3s ease; }
+.footer-content ul a:hover { color: #f9c74f; }
+.footer-body { max-width: 900px; margin: 0 auto; text-align: center; font-size: 0.9rem; color: #fff2ec; margin-bottom: 2rem; font-weight: bold}
+.footer-bottom { text-align: center; font-size: 0.9rem; color: white; }
+
+/* ========== BACK TO TOP BUTTON ========== */
+#backToTopBtn {
+  display: none; 
+  position: fixed;
+  bottom: 35px;
+  right: 35px;
+  z-index: 50;
+  background-color: #1F6F78; 
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+#backToTopBtn:hover {
+  background-color: #f9c74f; 
+  color: white;
+  transform: translateY(-3px);
+}
+
+/* ========== HERO SECTION ========== */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2.5rem 6rem 4rem;
+  background-color: #fff2ec;
+  border-bottom: none;
+}
+
+.hero-content {
+  flex: 1;
+  max-width: 560px;   
+}
+
+.hero-content h2 {
+  font-family: "Poppins", sans-serif;
+  font-size: 2.6rem;
+  color: #1f6f78;
+  margin-bottom: 1rem;
+}
+.hero-content p {
+  font-size: 1.1rem;
+  color: #2d2d2d;
+  margin-bottom: 1rem;
+  max-width: 100%;
+}
+
+.cta-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;    
+  margin-top: 0.6rem;
+  font-weight: bold;
+}
+
+.cta-btn {
+  display: inline-block;
+  background-color: #F9844A; 
+  color: #fff;
+  padding: 0.8rem 1.6rem;
+  border-radius: 2rem;
+  text-decoration: none;
+  font-weight: 700;
+  transition: background 0.25s ease, transform 0.15s ease;
+}
+.cta-btn:hover { background-color: #f9c74f; color: white }
+
+.hero-image img {
+  max-width: 360px;
+  border-radius: 1.5rem;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+/*!==== Main section ====*/
+/* ===========================
+        Comparison Tables
+   =========================== */
+
+/* ==== Table 1 ==== */
+.table1 {
+  width: 85%;
+  margin: 3rem auto;
+  border-collapse: collapse;
+  border-spacing: 0;
+  text-align: center;
+  background-color: white;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+}
+
+.table1 table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table1 th {
+  padding: 1rem;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+}
+
+.table1 th.feature-col { background-color: #F9C74F; color: #fff; }
+.table1 th.free-col { background-color: #1F6F78; color: #fff; }
+.table1 th.premium-col { background-color: #F9844A; color: #fff; }
+
+.table1 td {
+  padding: 1.2rem;
+  border: 1px solid #ddd;
+  vertical-align: middle;
+}
+
+.table1 td.feature {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  font-weight: 700;
+  color: #2D2D2D;
+}
+
+.table1 td.feature img {
+  width: 28px;
+  height: 28px;
+}
+
+.table1 tbody tr:hover {
+  background-color: #fff8f2;
+  transition: background 0.3s ease;
+}
+
+/* ==== Table 2 ==== */
+.table2 {
+  width: 70%;
+  margin: 3rem auto;
+  background-color: #fff;
+  border: 2px solid #1F6F78;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.table2 table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table2 td {
+  width: 50%;
+  padding: 2rem;
+  text-align: center;
+  vertical-align: top;
+}
+
+.table2 tr td:first-child {
+  border-right: 1px solid #ccc;
+}
+
+.table2 h3 {
+  font-family: "Poppins", sans-serif;
+  margin-bottom: 0.75rem;
+  font-size: 1.3rem;
+}
+
+.table2 .free-side h3 { color: #1F6F78; }
+.table2 .premium-side h3 { color: #F9844A; }
+
+.table2 p {
+  font-size: 1rem;
+  color: #2D2D2D;
+  line-height: 1.5;
+}
+
+/* ================= SUCCESS POPUP ================= */
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.popup.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.popup-content {
+  background: #ffffff;
+  padding: 2rem 2.5rem;
+  border-radius: 1rem;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  max-width: 420px;
+  border-top: 6px solid #F9844A; /* Moodi+ orange */
+}
+
+.popup-content h3 {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.6rem;
+  color: #1F6F78;
+  margin-bottom: 0.6rem;
+}
+
+.popup-content p {
+  color: #2d2d2d;
+  font-size: 1rem;
+}
+

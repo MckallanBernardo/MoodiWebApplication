@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Moodi Plus | Moodi</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="moodiPlus.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <img src="images/Secondary Horizontal Layout.png" alt="Moodi Logo">
+    </div>
+
+    <div class="nav-inner">
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contactUs.html">Contact Us</a></li>
+        <li><a href="moodiPlus.html" class="active">Moodi+</a></li>
+      </ul>
+      <a href="login.html" class="login-btn">Login / Sign Up</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section-->
+    <header class="hero">
+        <div class="hero-content">
+        <h2>Choose the Moodi that works for you.</h2>
+        <p>Start free with simple, readable threads, or unlock Moodi+ for more advanced features.</p>
+
+        <div class="cta-wrapper">
+            <a href="#" class="cta-btn">Get Moodi+</a>
+        </div>
+        </div>
+        <div class="hero-image">
+            <img src="images/emotional-well-being-mental-health-color-icon-illustration-vector.jpg" alt="Moodi Plus">
+        </div>
+    </header>
+
+  <!-- Main Content -->
+   <section class="table1">
+  <table>
+    <thead>
+      <tr>
+        <th class="feature-col">Feature</th>
+        <th class="free-col">Moodi Free</th>
+        <th class="premium-col">Moodi+ Premium</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="feature">
+          <img src="images/peer-logo.png" alt="Peer Support Icon">
+          <strong>Peer Support</strong>
+        </td>
+        <td>Browse only</td>
+        <td>Full interaction</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="table2">
+  <table>
+    <tbody>
+      <tr>
+        <td class="free-side">
+          <h3>Moodi Free</h3>
+          <p>Always free, basic features.</p>
+        </td>
+        <td class="premium-side">
+          <h3>Moodi+</h3>
+          <p>R49/month</p>
+          <p>Affordable. Private. Cancel anytime.</p>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+
+    <div class="cta-wrapper">
+      <a href="#" class="cta-btn">Upgrade to Moodi+</a>
+    </div>
+
+    <!-- Moodi+ Success Popup -->
+<div id="plusPopup" class="popup hidden">
+  <div class="popup-content">
+    <h3>You're all set!</h3>
+    <p>Your Moodi+ upgrade is confirmed.</p>
+  </div>
+</div>
+
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-content">
+        <h4>About</h4>
+        <ul>
+          <li><a href="about.html">About Moodi</a></li>
+          <li><a href="about.html#vision">Vision and Mission</a></li>
+          <li><a href="about.html#origin">Our Story</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-content">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contactUs.html">Contact Us</a></li>
+          <li><a href="faq.html">FAQs</a></li>
+          <li><a href="#">Crisis Helplines</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-content">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms and Conditions</a></li>
+          <li><a href="#">Data Protection</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-body">
+      <p>Moodi is not a substitute for professional medical advice, diagnosis, or treatment. If you are in crisis, please contact a licensed professional or call a local helpline immediately.</p>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 Moodi. All rights reserved. Built in South Africa.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTopBtn" title="Go to top">↑</button>
+
+  <script>
+    const backToTopBtn = document.getElementById("backToTopBtn");
+
+    window.onscroll = function () {
+      if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+        backToTopBtn.style.display = "block";
+      } else {
+        backToTopBtn.style.display = "none";
+      }
+    };
+
+    backToTopBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+/* ===========================
+     MOODI+ CONFIRMATION POPUP
+     =========================== */
+  const plusPopup = document.getElementById("plusPopup");
+  const plusButtons = document.querySelectorAll(".cta-btn"); 
+
+  plusButtons.forEach(button => {
+    button.addEventListener("click", (e) => {
+      e.preventDefault();
+      plusPopup.classList.add("show");
+
+      setTimeout(() => {
+        plusPopup.classList.remove("show");
+      }, 2500);
+    });
+  });
+    
+  </script>
+</body>
+</html>

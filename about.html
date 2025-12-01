@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About Moodi | Your Mental Wellness Matters</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="about.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+  <nav class="navbar">
+  <div class="logo">
+    <img src="images/Secondary Horizontal Layout.png" alt="Moodi Logo">
+  </div>
+
+  <div class="nav-inner">
+    <ul class="nav-links">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="contactUs.html">Contact Us</a></li>
+      <li><a href="moodiPlus.html">Moodi+</a></li>
+    </ul>
+
+    <a href="login.html" class="login-btn">Login / Sign Up</a>
+  </div>
+</nav>
+
+<!-- Main Content -->
+<main>
+  <section class="about-section">
+    <div class="about-header">
+      <h1>About</h1>
+      <h3>What are we about?</h3>
+      <p>Moodi aims to become South Africa’s leading platform for accessible mental wellness, empowering millions to care for their mental health with dignity, ease and support, no matter their background, location, or income. With room to grow into other developing markets.</p>
+    </div>
+    
+    <div class="about-image">
+      <img src="images/full-shot-happy-family-sitting-couch.jpg" alt="Family sitting on couch smiling">
+    </div>
+  </section>
+
+    <section class="mission-section">
+    <div class="moodi-smile-image">
+      <img src="images/moodi-smile.png" alt="Family sitting on couch smiling">
+    </div>
+
+    <div class="about-mission">
+      <h3 id="mission">Our Mission</h3>
+      <p>
+        To make mental health support accessible, affordable, and stigma-free for all South Africans by providing a platform that connects users with a supportive community, where they can learn and anonymously ask questions about mental health.
+      </p>
+    </div>
+    </section>
+    
+    <div class="contact-us">
+        <h3>Connect With Us</h3>
+        <a href="contactUs.html" class="contact-btn">Contact Us</a>
+    </div>
+
+</main>
+
+<!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-content">
+        <h4>About</h4>
+        <ul>
+          <li><a href="about.html">About Moodi</a></li>
+          <li><a href="about.html#vision">Vision and Mission</a></li>
+          <li><a href="about.html#origin">Our Story</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-content">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contactUs.html">Contact Us</a></li>
+          <li><a href="faq.html">FAQs</a></li>
+          <li><a href="#">Crisis Helplines</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-content">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms and Conditions</a></li>
+          <li><a href="#">Data Protection</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-body">
+      <p>
+        Moodi is not a substitute for professional medical advice, diagnosis, or treatment.
+        If you are in crisis, please contact a licensed professional or call a local helpline immediately.
+      </p>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 Moodi. All rights reserved. Built in South Africa.</p>
+    </div>
+  </footer>
+
+<!-- Back to Top Button -->
+<button id="backToTopBtn" title="Go to top">↑</button>
+
+<script>
+  const backToTopBtn = document.getElementById("backToTopBtn");
+
+  window.onscroll = function () {
+    if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+      backToTopBtn.style.display = "block";
+    } else {
+      backToTopBtn.style.display = "none";
+    }
+  };
+
+  backToTopBtn.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+</script>
+
+</body>
+
+</html>

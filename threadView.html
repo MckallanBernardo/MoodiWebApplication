@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Thread View | Moodi</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="threadView.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <img src="images/Secondary Horizontal Layout.png" alt="Moodi Logo">
+    </div>
+
+    <div class="nav-inner">
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contactUs.html">Contact Us</a></li>
+        <li><a href="moodiPlus.html">Moodi+</a></li>
+      </ul>
+      <div class="user-profile">Hello, Jordan</div>
+    </div>
+  </nav>
+
+  <!-- THREAD CONTENT -->
+  <section class="thread-container" id="thread-container">
+    <a href="peerSupport.html" class="back-btn">Back to Peer Support</a>
+    <div class="thread-card" id="thread-card">
+      <h1 id="thread-title">Loading...</h1>
+      <p class="thread-body" id="thread-body">...</p>
+      <div class="thread-meta" id="thread-meta"></div>
+    </div>
+
+    <div class="replies-card" id="replies-card">
+      <h2 id="replies-title">Replies</h2>
+      <div id="replies-list"></div>
+
+      <!-- Reply Box -->
+<div class="reply-box">
+  <h3 class="reply-box-title">Your Reply</h3>
+
+  <textarea
+    id="replyInput"
+    placeholder="Write your reply..."
+  ></textarea>
+
+  <button class="submit-reply-btn">Post Reply</button>
+</div>
+
+
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-content">
+        <h4>About</h4>
+        <ul>
+          <li><a href="about.html">About Moodi</a></li>
+          <li><a href="about.html#vision">Vision and Mission</a></li>
+          <li><a href="about.html#origin">Our Story</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-content">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contactUs.html">Contact Us</a></li>
+          <li><a href="faq.html">FAQs</a></li>
+          <li><a href="#">Crisis Helplines</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-content">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms and Conditions</a></li>
+          <li><a href="#">Data Protection</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-body">
+      <p>
+        Moodi is not a substitute for professional medical advice, diagnosis, or treatment.
+        If you are in crisis, please contact a licensed professional or call a local helpline immediately.
+      </p>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 Moodi. All rights reserved. Built in South Africa.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="backToTopBtn" title="Go to top">↑</button>
+
+  <!-- Scripts -->
+  <script src="threadsData.js"></script>
+  <script src="threadView.js"></script>
+</body>
+</html>

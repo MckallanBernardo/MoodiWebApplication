@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Moodi | Your Mental Wellness Matters</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+  <div class="logo">
+    <img src="images/Secondary Horizontal Layout.png" alt="Moodi Logo">
+  </div>
+
+  <div class="nav-inner">
+    <ul class="nav-links">
+      <li><a href="home.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contactUs.html">Contact Us</a></li>
+      <li><a href="moodiPlus.html">Moodi+</a></li>
+    </ul>
+
+    <a href="login.html" class="login-btn">Login / Sign Up</a>
+  </div>
+</nav>
+
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Your mental wellness matters</h1>
+      <p>
+        Moodi provides affordable, stigma-free mental health support through
+        peer support and a safe community.
+      </p>
+
+      <div class="cta-wrapper">
+        <a href="peerSupport.html" class="cta-btn">View Threads</a>
+        <p class="subtext">Free, private</p>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="images/L’ombre de la sérénité.jpeg" alt="Person meditating at sunrise">
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Core Feature -->
+    <section class="features">
+      <div class="header">
+        <h2>Core Feature</h2>
+        <p>
+          Moodi offers a simple service to connect with a community, in a safe
+          and anonymous space.
+        </p>
+      </div>
+
+      <div class="feature-cards">
+        <div class="card peer-support">
+          <img src="images/peer-logo.png" alt="Peer Support Icon">
+          <h3>Peer Support</h3>
+          <p>Share and connect in a safe, anonymous community.</p>
+          <a href="peerSupport.html" class="feature-btn">Peer Support</a>
+        </div>
+      </div>
+
+      <div class="moodi-plus">
+        <a href="moodiPlus.html" class="feature-btn plus-btn">Get Moodi+</a>
+        <p>Unlock premium features</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-content">
+        <h4>About</h4>
+        <ul>
+          <li><a href="about.html">About Moodi</a></li>
+          <li><a href="about.html#vision">Vision and Mission</a></li>
+          <li><a href="about.html#origin">Our Story</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-content">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contactUs.html">Contact Us</a></li>
+          <li><a href="faq.html">FAQs</a></li>
+          <li><a href="#">Crisis Helplines</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-content">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms and Conditions</a></li>
+          <li><a href="#">Data Protection</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-body">
+      <p>
+        Moodi is not a substitute for professional medical advice, diagnosis, or treatment.
+        If you are in crisis, please contact a licensed professional or call a local helpline immediately.
+      </p>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 Moodi. All rights reserved. Built in South Africa.</p>
+    </div>
+  </footer>
+
+<!-- Back to Top Button -->
+<button id="backToTopBtn" title="Go to top">↑</button>
+
+<script>
+  const backToTopBtn = document.getElementById("backToTopBtn");
+
+  window.onscroll = function () {
+    if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+      backToTopBtn.style.display = "block";
+    } else {
+      backToTopBtn.style.display = "none";
+    }
+  };
+
+  backToTopBtn.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+</script>
+
+
+</body>
+</html>

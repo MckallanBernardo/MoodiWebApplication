@@ -1,0 +1,214 @@
+/* ================================
+   MOODI HOME PAGE STYLES
+   Brand Palette:
+   Teal: #1F6F78
+   Light Beige: #FFF2EC
+   Saffron Yellow: #F9C74F
+   Coral Orange: #F9844A
+   Charcoal Grey: #2D2D2D
+   ================================ */
+
+/* ========== GLOBAL RESET ========== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: "Nunito", sans-serif;
+  background-color: #fff2ec;
+  color: #2d2d2d;
+  line-height: 1.6;
+}
+
+/* ========== NAVBAR ========== */
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 2rem;
+  /*position: sticky;  Come back to this later */
+  top: 0;
+  z-index: 20;
+  background: transparent; 
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  z-index: 30;
+}
+.logo img {
+  height: 140px; 
+  display: block;
+  border-radius: 50px;
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex: 1;                
+  background-color: #1f6f78; 
+  padding: 0.6rem 1rem;
+  border-radius: 97px;    
+  box-shadow: 0 6px 18px rgba(31,111,120,0.06);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.75rem;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  transform: translateX(50px);
+}
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+  font-size: 1.05rem;       
+  padding: 0.6rem 1rem;      
+  border-radius: 2rem;      
+}
+
+.nav-links a:hover,
+.nav-links .active {
+  background-color: rgba(255, 255, 255, 0.15); 
+}
+
+
+.login-btn {
+  background-color: #1F6F78;
+  color: #fff;
+  padding: 0.5rem 0.95rem;
+  border-radius: 97px;
+  text-decoration: none;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background 0.2s ease, transform 0.12s ease;
+}
+.login-btn:hover {
+  background-color: #f9c74f;
+  color: white;
+}
+
+/* ========== FOOTER ========== */
+footer {
+  background-color: #1f6f78;
+  color: white;
+  padding: 3rem 2rem 1rem;
+  margin-top: 3rem;
+}
+.footer-container { display: flex; flex-wrap: wrap; justify-content: space-around; gap: 2rem; margin-bottom: 2rem; }
+.footer-content h4 { margin-bottom: 1rem; font-family: "Poppins", sans-serif; color: white; }
+.footer-content ul { list-style: none; }
+.footer-content ul li { margin-bottom: 0.5rem; }
+.footer-content ul a { text-decoration: none; color: white; transition: color 0.3s ease; }
+.footer-content ul a:hover { color: #f9c74f; }
+.footer-body { max-width: 900px; margin: 0 auto; text-align: center; font-size: 0.9rem; color: #fff2ec; margin-bottom: 2rem; font-weight: bold}
+.footer-bottom { text-align: center; font-size: 0.9rem; color: white; }
+
+/* ========== BACK TO TOP BUTTON ========== */
+#backToTopBtn {
+  display: none; 
+  position: fixed;
+  bottom: 35px;
+  right: 35px;
+  z-index: 50;
+  background-color: #1F6F78; 
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+#backToTopBtn:hover {
+  background-color: #f9c74f; 
+  color: white;
+  transform: translateY(-3px);
+}
+
+/*====== Main Section ======*/
+h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: 2.6rem;
+  color: #1f6f78;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.8rem;
+  color: #1f6f78;
+  margin-bottom: 1rem;
+}
+
+ .about-section{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2.5rem 6rem 4rem;
+  background-color: #fff2ec;
+  border-bottom: none;
+}
+
+.about-header p {
+    max-width: 600px;
+}
+
+ .mission-section{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2.5rem 6rem 4rem;
+  background-color: #fff2ec;
+  border-bottom: none;
+}
+
+.about-mission {
+  max-width: 600px;
+}
+
+.main p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  color: #2d2d2d;
+  max-width: 100%;
+}
+
+.about-image img {
+  max-width: 420px;
+  border-radius: 1.5rem;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+.moodi-smile-image img {
+  max-width: 300px;
+  border-radius: 1.5rem;
+}
+
+.contact-us {
+  text-align: center;
+  color: white;
+  padding: 3rem 2rem;
+  border-radius: 1rem;
+  margin: 3rem auto 0;
+  max-width: 600px;
+}
+.contact-us .contact-btn {
+  background-color: #1f6f78;
+  color: white;
+  font-weight: 700;
+  padding: 0.75rem 1.5rem;
+  border-radius: 2rem;
+  text-decoration: none;
+}
+.contact-btn:hover { 
+    background-color: #f9c74f; color: white; 
+}

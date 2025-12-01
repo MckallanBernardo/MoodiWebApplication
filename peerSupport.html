@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Peer Support | Moodi</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="peerSupport.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <img src="images/Secondary Horizontal Layout.png" alt="Moodi Logo">
+    </div>
+
+    <div class="nav-inner">
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contactUs.html">Contact Us</a></li>
+        <li><a href="moodiPlus.html">Moodi+</a></li>
+      </ul>
+      <div class="user-profile">Hello, Jordan</div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>You're not alone</h1>
+      <p>Connect with others who understand. Share experiences, or just listen.</p>
+
+      <div class="cta-wrapper">
+        <a href="createThread.html" class="cta-btn">Start a new discussion</a>
+        
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="images/people-meeting-support-group.jpg" alt="Support group">
+    </div>
+  </section>
+
+  <!-- Threads Section -->
+  <section class="threads-section">
+    <div class="threads-header">
+      <h2>Community Threads</h2>
+      <p>Join the conversation. You can browse, read, or share your thoughts.</p>
+    </div>
+
+    <div class="threads-box">
+      <div class="thread-filters">
+        <button class="active">All</button>
+        <button>General</button>
+        <button>Stress</button>
+        <button>School/Studies</button>
+        <button>Work</button>
+        <button>Relationships</button>
+      </div>
+
+      <div class="thread-list">
+        <!-- SCHOOL/STUDIES -->
+        <div class="thread-item" data-category="School/Studies">
+          <h3>Feeling overwhelmed with exams</h3>
+          <p>I’m feeling overwhelmed with exams and have no idea how to manage...</p>
+          <div class="thread-meta">
+            <span class="reply-count">8 replies</span>
+            <span class="post-time">• 2 hours ago</span>
+          </div>
+        </div>
+
+        <div class="thread-item" data-category="School/Studies">
+          <h3>Can't focus during study sessions</h3>
+          <p>Every time I sit down to study, my mind wanders. I end up scrolling...</p>
+          <div class="thread-meta">
+            <span class="reply-count">12 replies</span>
+            <span class="post-time">• 5 hours ago</span>
+          </div>
+        </div>
+
+        <div class="thread-item" data-category="School/Studies">
+          <h3>Group project stress</h3>
+          <p>I feel like I’m doing all the work while my group mates don’t contribute. It’s making me resent the project…</p>
+          <div class="thread-meta">
+            <span class="reply-count">5 replies</span>
+            <span class="post-time">• 9 hours ago</span>
+          </div>
+        </div>
+
+        <!-- GENERAL -->
+        <div class="thread-item" data-category="General">
+          <h3>Feeling lonely lately</h3>
+          <p>I just feel like nobody really understands me right now. Anyone else feel like this?</p>
+          <div class="thread-meta">
+            <span class="reply-count">10 replies</span>
+            <span class="post-time">• 1 day ago</span>
+          </div>
+        </div>
+
+        <div class="thread-item" data-category="General">
+          <h3>Finding motivation in daily life</h3>
+          <p>Some days I just can’t seem to get out of bed or do anything productive...</p>
+          <div class="thread-meta">
+            <span class="reply-count">7 replies</span>
+            <span class="post-time">• 3 days ago</span>
+          </div>
+        </div>
+
+        <!-- STRESS -->
+        <div class="thread-item" data-category="Stress">
+          <h3>Feeling anxious about the future</h3>
+          <p>Work, school, and life are piling up. I don’t know where to start...</p>
+          <div class="thread-meta">
+            <span class="reply-count">15 replies</span>
+            <span class="post-time">• 5 hours ago</span>
+          </div>
+        </div>
+
+        <div class="thread-item" data-category="Stress">
+          <h3>Managing panic attacks</h3>
+          <p>Sometimes I feel like I can’t breathe. What are your coping strategies?</p>
+          <div class="thread-meta">
+            <span class="reply-count">9 replies</span>
+            <span class="post-time">• 1 day ago</span>
+          </div>
+        </div>
+
+        <!-- WORK -->
+        <div class="thread-item" data-category="Work">
+          <h3>Burnout at work</h3>
+          <p>Deadlines are relentless and I feel exhausted. How do you handle burnout?</p>
+          <div class="thread-meta">
+            <span class="reply-count">6 replies</span>
+            <span class="post-time">• 2 hours ago</span>
+          </div>
+        </div>
+
+        <div class="thread-item" data-category="Work">
+          <h3>Difficult colleague interactions</h3>
+          <p>My coworker keeps undermining my work. How do you deal with toxic colleagues?</p>
+          <div class="thread-meta">
+            <span class="reply-count">4 replies</span>
+            <span class="post-time">• 4 hours ago</span>
+          </div>
+        </div>
+
+        <!-- RELATIONSHIPS -->
+        <div class="thread-item" data-category="Relationships">
+          <h3>Struggling with a breakup</h3>
+          <p>I’ve been heartbroken for weeks. Any advice on moving on?</p>
+          <div class="thread-meta">
+            <span class="reply-count">20 replies</span>
+            <span class="post-time">• 3 days ago</span>
+          </div>
+        </div>
+
+        <div class="thread-item" data-category="Relationships">
+          <h3>Communication issues with partner</h3>
+          <p>We argue over small things and it keeps escalating. How do you communicate better?</p>
+          <div class="thread-meta">
+            <span class="reply-count">11 replies</span>
+            <span class="post-time">• 2 days ago</span>
+          </div>
+        </div>
+      </div>
+
+      <button class="expand-btn">Expand for more</button>
+    </div>
+
+  </section>
+
+<!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-content">
+        <h4>About</h4>
+        <ul>
+          <li><a href="about.html">About Moodi</a></li>
+          <li><a href="about.html#vision">Vision and Mission</a></li>
+          <li><a href="about.html#origin">Our Story</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-content">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contactUs.html">Contact Us</a></li>
+          <li><a href="faq.html">FAQs</a></li>
+          <li><a href="#">Crisis Helplines</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-content">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms and Conditions</a></li>
+          <li><a href="#">Data Protection</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-body">
+      <p>
+        Moodi is not a substitute for professional medical advice, diagnosis, or treatment.
+        If you are in crisis, please contact a licensed professional or call a local helpline immediately.
+      </p>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 Moodi. All rights reserved. Built in South Africa.</p>
+    </div>
+  </footer>
+
+  <button id="backToTopBtn" title="Go to top">↑</button>
+
+
+<script src="peerSupport.js"></script>
+
+</body>
+</html>

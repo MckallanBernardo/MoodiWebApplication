@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login | Moodi</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+  <main class="login-container">
+    <div class="logo">
+      <img src="images/Secondary Horizontal Layout.png" alt="Moodi Logo">
+    </div>
+
+    <div class="intro-text">
+      <h1>Your mental wellness matters</h1>
+    </div>
+
+    <div class="crisis-note">
+        <p>⚠️ If you are in immediate danger or crisis, please contact your local emergency services or a crisis helpline now.</p>
+      </div>
+
+    <form class="login-form" action="#" method="post">
+      <h3>Welcome back!</h3>
+
+      <input type="email" id="email" name="email" placeholder="Email" required>
+      <input type="password" id="password" name="password" placeholder="Password" required>
+
+      <div class="remember">
+        <input type="checkbox" id="remember" name="remember">
+        <label for="remember">Remember password</label>
+      </div>
+
+      <button type="submit">Login</button>
+
+      <p class="signup-text">
+        Don’t have an account? <a href="signup.html">Create account</a>
+      </p>
+    </form>
+  </main>
+
+  <!-- Login Success Popup -->
+<div id="loginPopup" class="popup hidden">
+  <div class="popup-content">
+    <h3>Login Successful</h3>
+    <p>Welcome back! Redirecting...</p>
+  </div>
+</div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-body">
+      <p>
+        Moodi is not a substitute for professional medical advice, diagnosis, or treatment. 
+        If you are in crisis, please contact a licensed professional or call a local helpline immediately.
+      </p>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 Moodi. All rights reserved. Built in South Africa.</p>
+    </div>
+  </footer>
+
+<script>
+  /* ===========================
+        LOGIN CONFIRMATION POPUP
+     =========================== */
+
+  const loginPopup = document.getElementById("loginPopup");
+  const loginForm = document.querySelector(".login-form");
+
+  loginForm.addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    loginPopup.classList.add("show");
+
+    setTimeout(() => {
+      loginPopup.classList.remove("show");
+    }, 2500);
+
+    setTimeout(() => {
+    window.location.href = "home.html";
+    }, 2600);
+  });
+</script>
+
+
+</body>
+</html>

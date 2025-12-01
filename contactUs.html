@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact Us | Moodi</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="contactUs.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <img src="images/Secondary Horizontal Layout.png" alt="Moodi Logo">
+    </div>
+
+    <div class="nav-inner">
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contactUs.html" class="active">Contact Us</a></li>
+        <li><a href="moodiPlus.html">Moodi+</a></li>
+      </ul>
+      <a href="login.html" class="login-btn">Login / Sign Up</a>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+    <section class="contact-section">
+      <div class="contact-header">
+        <h1>Contact Us</h1>
+        <p>Have a question or feedback? We’re here to help.</p>
+      </div>
+
+      <div class="crisis-note">
+        <p>⚠️ If you are in immediate danger or crisis, please contact your local emergency services or a crisis helpline now.</p>
+      </div>
+
+      <div class="contact-form">
+        <form action="#" method="post">
+          <input type="text" id="name" name="name" placeholder="Full Name" required>
+
+          <input type="email" id="email" name="email" placeholder="Email Address" required>
+
+          <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+
+          <label for="consent" class="consent-label">
+            <input type="checkbox" id="consent" name="consent" required>
+            <span>I consent to Moodi storing my message and contacting me.</span>
+          </label>
+
+
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Success Popup -->
+<div id="successPopup" class="popup hidden">
+  <div class="popup-content">
+    <h3>Message Sent!</h3>
+    <p>Thank you for reaching out. We’ll get back to you soon.</p>
+  </div>
+</div>
+
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-content">
+        <h4>About</h4>
+        <ul>
+          <li><a href="about.html">About Moodi</a></li>
+          <li><a href="about.html#vision">Vision and Mission</a></li>
+          <li><a href="about.html#origin">Our Story</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-content">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contactUs.html">Contact Us</a></li>
+          <li><a href="faq.html">FAQs</a></li>
+          <li><a href="#">Crisis Helplines</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-content">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms and Conditions</a></li>
+          <li><a href="#">Data Protection</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-body">
+      <p>Moodi is not a substitute for professional medical advice, diagnosis, or treatment. If you are in crisis, please contact a licensed professional or call a local helpline immediately.</p>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 Moodi. All rights reserved. Built in South Africa.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTopBtn" title="Go to top">↑</button>
+
+  <script>
+    const backToTopBtn = document.getElementById("backToTopBtn");
+
+    window.onscroll = function () {
+      if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+        backToTopBtn.style.display = "block";
+      } else {
+        backToTopBtn.style.display = "none";
+      }
+    };
+
+    backToTopBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+// Confirmation popup handler
+document.querySelector(".contact-form form").addEventListener("submit", function(event) {
+  event.preventDefault(); 
+
+  const popup = document.getElementById("successPopup");
+  
+  popup.classList.remove("hidden"); 
+
+  setTimeout(() => {
+    popup.classList.add("hidden");
+  }, 2500);
+
+  this.reset();
+});
+
+
+  </script>
+</body>
+</html>

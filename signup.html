@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sign Up | Moodi</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="signup.css">
+</head>
+
+<body>
+  <main class="login-container">
+    <div class="logo">
+      <img src="images/Secondary Horizontal Layout.png" alt="Moodi Logo">
+    </div>
+
+    <div class="intro-text">
+      <h1>Join Moodi today</h1>
+    </div>
+
+    <div class="crisis-note">
+      <p>⚠️ If you are in immediate danger or crisis, please contact your local emergency services or a crisis helpline now.</p>
+    </div>
+
+    <form class="login-form" action="#" method="post">
+      <h3>Create your account</h3>
+
+      <input type="text" id="name" name="name" placeholder="Full Name" required>
+      <input type="email" id="email" name="email" placeholder="Email" required>
+      <input type="password" id="password" name="password" placeholder="Password" required>
+
+      <button type="submit">Sign Up</button>
+
+      <p class="signup-text">
+        Already have an account? <a href="login.html">Login</a>
+      </p>
+    </form>
+  </main>
+
+<!-- Sign Up Success Popup -->
+<div id="signupPopup" class="popup hidden">
+  <div class="popup-content">
+    <h3>Account Created</h3>
+    <p>Your Moodi account has been successfully created!</p>
+  </div>
+</div>
+
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-body">
+      <p>
+        Moodi is not a substitute for professional medical advice, diagnosis, or treatment. 
+        If you are in crisis, please contact a licensed professional or call a local helpline immediately.
+      </p>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 Moodi. All rights reserved. Built in South Africa.</p>
+    </div>
+  </footer>
+
+<script>
+  /* ===========================
+       SIGN UP CONFIRMATION POPUP
+     =========================== */
+
+  const signupPopup = document.getElementById("signupPopup");
+  const signupForm = document.querySelector(".login-form");
+
+  signupForm.addEventListener("submit", function(e) {
+    e.preventDefault(); 
+
+    signupPopup.classList.add("show");
+
+    setTimeout(() => {
+      signupPopup.classList.remove("show");
+    }, 2500);
+
+    setTimeout(() => {
+      window.location.href = "home.html";
+     }, 2600);
+  });
+</script>
+
+
+</body>
+</html>
